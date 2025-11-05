@@ -1,7 +1,9 @@
 pipeline {
     agent any
     options { timestamps() }
-
+environement{
+    IMAGE = desktopi\lenevo
+}
     stages {
         stage('Cloner le dépôt') {
             steps {
