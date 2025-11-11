@@ -1,8 +1,9 @@
-pipeline {
+ pipeline {
     agent any
     options { timestamps() }
 environement{
     IMAGE = omarhamdi21/repodockerhub  
+    TAG
     stages {
         stage('Cloner le dépôt') {
             steps {
