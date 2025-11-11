@@ -2,8 +2,7 @@ pipeline {
     agent any
     options { timestamps() }
 environement{
-    IMAGE = desktopi\lenevo
-}
+    IMAGE = omarhamdi21/repodockerhub  
     stages {
         stage('Cloner le dépôt') {
             steps {
@@ -42,10 +41,10 @@ environement{
 
     post {
         success {
-            echo '✅ Build OK'
+            echo '✅ Build + test +push OK'
         }
         failure {
-            echo '❌ Build KO'
+            echo '❌ Build+ push +test+ KO'
         }
     }
 }
